@@ -1,0 +1,18 @@
+name: IndexNow ping
+on:
+  push:
+    branches: [main]
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait for GitHub Pages to deploy
+        run: sleep 120
+      - name: Submit sitemap URLs to IndexNow
+        run: |
+          urls=$(grep -o '<loc>[^<]*</loc>' sitemap.xml | sed 's/<[^>]*>//g' | sed 's/.*/"&"/' | paste -sd, -)
+          curl -sS -o /dev/null -w "IndexNow response: %{http_code}\n" \
+            -X POST "https://api.indexnow.org/indexnow" \
+            -H "Content-Type: application/json; charset=utf-8" \
+            -d "{\"host\":\"futurebrainmarketing.com\",\"key\":\"f1c320f12a0df2166a0ee5ba7fd197c9\",\"keyLocation\":\"https://futurebrainmarketing.com/f1c320f12a0df2166a0ee5ba7fd197c9.txt\",\"urlList\":[$urls]}"
