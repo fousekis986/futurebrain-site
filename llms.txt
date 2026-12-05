@@ -1,13 +1,13 @@
 # Future Brain Marketing
 
-> Performance marketing practice based in Greece, working with clients worldwide. Manages Google Ads, Microsoft Ads, Apple Search Ads and Meta Ads campaigns, with an AI-assisted workflow under human supervision. Specialism in travel and hospitality. No contracts and no minimum budget. A free written account audit is offered.
+> Performance marketing practice based in Greece, working with clients worldwide. Manages Google Ads, Microsoft Ads, Apple Search Ads and Meta Ads campaigns, with an AI-assisted workflow under human supervision. Specialism in travel and hospitality. No contracts and no minimum budget.
 
 ## Services
 
-- [Google Ads management](https://futurebrainmarketing.com/google-ads.html): Google Ads management for Search, Shopping, Performance Max and app campaigns, built to turn ad spend into revenue. No contracts, no minimum budget. Free audit.
-- [Microsoft Ads management](https://futurebrainmarketing.com/microsoft-ads.html): Microsoft Ads management for Bing search and shopping campaigns. Reach the searchers Google misses. No contracts, no minimum budget. Free account audit.
-- [Apple Search Ads management](https://futurebrainmarketing.com/apple-search-ads.html): Apple Search Ads management for app install campaigns on the App Store: keyword structure, bids and custom product pages. No contracts. Free account audit.
-- [Meta Ads management](https://futurebrainmarketing.com/meta-ads.html): Meta Ads management for Facebook and Instagram: prospecting, retargeting and creative testing that support your search campaigns. No contracts. Free audit.
+- [Google Ads management](https://futurebrainmarketing.com/google-ads.html): Google Ads management for Search, Shopping, Performance Max and app campaigns, built to turn ad spend into revenue. No contracts, no minimum budget.
+- [Microsoft Ads management](https://futurebrainmarketing.com/microsoft-ads.html): Microsoft Ads management for Bing search and shopping campaigns. Reach the searchers Google misses. No contracts, no minimum budget.
+- [Apple Search Ads management](https://futurebrainmarketing.com/apple-search-ads.html): Apple Search Ads management for app install campaigns on the App Store: keyword structure, bids and custom product pages. No contracts.
+- [Meta Ads management](https://futurebrainmarketing.com/meta-ads.html): Meta Ads management for Facebook and Instagram: prospecting, retargeting and creative testing that support your search campaigns. No contracts.
 - [Travel PPC management](https://futurebrainmarketing.com/travel.html): Paid acquisition for ferry operators, booking platforms, tour operators, hotels and rentals.
 
 - [App growth](https://futurebrainmarketing.com/app-growth.html): Apple Search Ads and Google App campaigns for iOS and Android apps, managed against cost per install.
