@@ -293,6 +293,7 @@ input:focus,select:focus,a:focus-visible,button:focus-visible{outline:2px solid 
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #C5CAD3">Work email<input type="email" name="email" required autocomplete="email" style="width: 100%; box-sizing: border-box; background: #151921; border: 1px solid #4A515D; border-radius: 10px; color: #F6F4EF; font-family: inherit; font-size: 16px; padding: 14px 14px"></label>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #C5CAD3">Website<input type="url" name="website" placeholder="https://" style="width: 100%; box-sizing: border-box; background: #151921; border: 1px solid #4A515D; border-radius: 10px; color: #F6F4EF; font-family: inherit; font-size: 16px; padding: 14px 14px"></label>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #C5CAD3">Monthly ad spend<select name="spend" style="width: 100%; box-sizing: border-box; background: #151921; border: 1px solid #4A515D; border-radius: 10px; color: #F6F4EF; font-family: inherit; font-size: 16px; padding: 14px 14px"><option>Under €2,000</option><option>€2,000 to €10,000</option><option>€10,000 to €50,000</option><option>Over €50,000</option><option>Not advertising yet</option></select></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #C5CAD3">Message<textarea name="message" rows="4" placeholder="Tell me what you need help with" style="width: 100%; box-sizing: border-box; background: #151921; border: 1px solid #4A515D; border-radius: 10px; color: #F6F4EF; font-family: inherit; font-size: 16px; line-height: 1.5; padding: 14px 14px; resize: vertical; min-height: 120px"></textarea></label>
 <button class="fb-btn" type="submit" style="margin-top: 8px; background: #C8F03C; color: #0E1116; border: 0; border-radius: 999px; font-family: inherit; font-size: 17px; font-weight: 500; padding: 16px 28px; cursor: pointer">Send message</button>
 <p style="margin: 0; font-size: 14px; color: #9AA3AF">I reply within one working day.</p>
 </form>
@@ -343,7 +344,9 @@ input:focus,select:focus,a:focus-visible,button:focus-visible{outline:2px solid 
   // To collect submissions without email, point the form at a form service instead.
   var form = document.getElementById('contact-form');
   if(form){ form.addEventListener('submit', function(ev){ ev.preventDefault();
-    var f = form.elements, lines = ['Name: ' + f.name.value, 'Email: ' + f.email.value, 'Website: ' + f.website.value, 'Monthly ad spend: ' + f.spend.value];
+    var f = form.elements, lines = ['Name: ' + f.name.value, 'Email: ' + f.email.value, 'Website: ' + f.website.value];
+    if(f.spend) lines.push('Monthly ad spend: ' + f.spend.value);
+    if(f.message && f.message.value.trim()) lines.push('', 'Message:', f.message.value.trim());
     window.location.href = 'mailto:info@futurebrainmarketing.com?subject=' + encodeURIComponent(form.getAttribute('data-subject')) + '&body=' + encodeURIComponent(lines.join('\n'));
   }); }
   // newsletter: paste your email service's form address between the quotes to collect sign-ups there.
