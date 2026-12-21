@@ -38,7 +38,9 @@ Paid acquisition for a global ferry booking platform, November 2025 to October 2
 
 ## Key pages
 
-- [Home](https://futurebrainmarketing.com/): services, results, how the work is done, FAQ
+- [Home](https://futurebrainmarketing.com/): services, headline results, how the work is done, FAQ
+- [About](https://futurebrainmarketing.com/about.html): who runs the practice and how AI is used in the work
+- [Results](https://futurebrainmarketing.com/results.html): results by platform and case studies
 - [Travel and hospitality](https://futurebrainmarketing.com/travel.html)
 - [Privacy](https://futurebrainmarketing.com/privacy.html)
 
