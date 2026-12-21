@@ -55,7 +55,14 @@ input:focus,select:focus,a:focus-visible,button:focus-visible{outline:2px solid 
 .fb-cookie .fb-no{background:transparent;color:#F6F4EF;border:1px solid #6B7280}
 @media (max-width:1235px){header nav{gap:8px 16px !important;font-size:14px !important}}
 @media (max-width:820px){header nav{gap:8px 12px !important}.fb-navcta{padding:12px 14px !important}}
-@media (max-width:760px){.fb-herofig{display:none !important}}
+.fb-menubtn{display:none;background:none;border:1px solid #262B33;border-radius:10px;width:44px;height:44px;align-items:center;justify-content:center;color:#F6F4EF;cursor:pointer;padding:0}
+@media (max-width:760px){
+ .fb-menubtn{display:inline-flex}
+ header nav{display:none !important}
+ header.fb-open nav{display:flex !important;flex-direction:column;align-items:stretch !important;gap:0 !important;position:absolute;top:100%;left:0;right:0;background:#0E1116;border-bottom:1px solid #262B33;padding:4px 20px 20px;font-size:17px !important}
+ header.fb-open .fb-navlink{display:block;padding:14px 0 !important;border-bottom:1px solid #262B33}
+ header.fb-open .fb-navcta{display:block;text-align:center;margin-top:16px}
+}
 @media (max-width:760px){
  .fb-navlink,.fb-navcta{display:none}
  .fb-wm{font-size:20px !important}
@@ -86,7 +93,8 @@ input:focus,select:focus,a:focus-visible,button:focus-visible{outline:2px solid 
 </svg>
 <span class="fb-wm" style="font-family: 'Manrope', sans-serif; font-size: 24px; font-weight: 800; letter-spacing: -0.03em; white-space: nowrap">future brain <span style="font-weight: 500; color: #C8F03C">marketing</span></span>
 </a>
-<nav aria-label="Main" style="display: flex; align-items: center; flex-wrap: wrap; gap: 8px 28px; font-size: 15px">
+<button class="fb-menubtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="fb-nav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
+<nav id="fb-nav" aria-label="Main" style="display: flex; align-items: center; flex-wrap: wrap; gap: 8px 28px; font-size: 15px">
 <a class="fb-navlink" href="#services" style="text-decoration: none; padding: 12px 0">Services</a>
 <a class="fb-navlink" href="travel.html" style="text-decoration: none; padding: 12px 0">Travel and hospitality</a>
 <a class="fb-navlink" href="about.html" style="text-decoration: none; padding: 12px 0">About</a>
@@ -107,63 +115,48 @@ input:focus,select:focus,a:focus-visible,button:focus-visible{outline:2px solid 
 </div>
 <p style="margin: 0; font-size: 15px; color: #9AA3AF">No contracts. No minimum budget.</p>
 </div>
-<div class="fb-herofig" style="flex: 1 1 340px; background: #151921; border: 1px solid #262B33; border-radius: 20px; padding: 28px">
-<svg viewBox="0 0 440 300" style="width: 100%; height: auto; display: block" fill="none" stroke-linecap="round" aria-hidden="true">
-<path d="M20 60H420M20 120H420M20 180H420M20 240H420" stroke="#262B33" stroke-width="1"></path>
-<path d="M20 232C120 228 200 214 280 206C340 200 380 198 420 196" stroke="#6B7280" stroke-width="4" stroke-dasharray="2 10"></path>
-<path class="fb-draw" d="M20 240C170 240 210 64 400 64" stroke="#C8F03C" stroke-width="7"></path>
-<circle class="fb-pulse" cx="400" cy="64" r="10" fill="#C8F03C"></circle>
-</svg>
-</div>
 </section>
 
 
 <section id="services" style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 40px">
 <div style="display: flex; flex-direction: column; gap: 12px">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #9AA3AF">Services</div>
 <h2 style="margin: 0; font-family: 'Manrope', sans-serif; font-weight: 800; font-size: clamp(2rem, 3.4vw, 2.9rem); line-height: 1.08; letter-spacing: -0.03em; max-width: 720px">PPC management on every channel where intent turns into revenue.</h2>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px">
 <div class="fb-card" style="background: #151921; border: 1px solid #262B33; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #C8F03C">01</div>
 <h3 style="margin: 0; font-family: 'Manrope', sans-serif; font-size: 22px; font-weight: 700">Google Ads and Microsoft Ads management</h3>
 <p style="margin: 0; font-size: 16px; color: #C5CAD3">Search, Shopping, Performance Max and remarketing campaigns.</p>
 <div class="fb-morerow"><a class="fb-more" href="google-ads.html">Google Ads <span aria-hidden="true">→</span></a><a class="fb-more" href="microsoft-ads.html">Microsoft Ads <span aria-hidden="true">→</span></a></div>
 </div>
 <div class="fb-card" style="background: #151921; border: 1px solid #262B33; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #C8F03C">02</div>
 <h3 style="margin: 0; font-family: 'Manrope', sans-serif; font-size: 22px; font-weight: 700">Apple Search Ads management</h3>
 <p style="margin: 0; font-size: 16px; color: #C5CAD3">App install campaigns and keyword strategy for the App Store.</p>
 <div class="fb-morerow"><a class="fb-more fb-stretch" href="apple-search-ads.html">Learn more <span aria-hidden="true">→</span></a></div>
 </div>
 <div class="fb-card" style="background: #151921; border: 1px solid #262B33; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #C8F03C">03</div>
 <h3 style="margin: 0; font-family: 'Manrope', sans-serif; font-size: 22px; font-weight: 700">Meta Ads management</h3>
 <p style="margin: 0; font-size: 16px; color: #C5CAD3">Meta campaigns that support search: prospecting, retargeting and creative testing.</p>
 <div class="fb-morerow"><a class="fb-more fb-stretch" href="meta-ads.html">Learn more <span aria-hidden="true">→</span></a></div>
 </div>
 <div class="fb-card" style="background: #151921; border: 1px solid #262B33; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #C8F03C">04</div>
 <h3 style="margin: 0; font-family: 'Manrope', sans-serif; font-size: 22px; font-weight: 700">Google Ads audits and consulting</h3>
 <p style="margin: 0; font-size: 16px; color: #C5CAD3">One-off account audits, tracking reviews and account restructures.</p>
 <div class="fb-morerow"><a class="fb-more fb-stretch" href="#contact">Get in touch <span aria-hidden="true">→</span></a></div>
 </div>
 </div>
-<p style="margin: 0; color: #9AA3AF; font-size: 15px">Also: <a href="travel.html">PPC for travel companies</a>, <a href="app-growth.html">app growth</a>, <a href="white-label-ppc.html">white-label PPC</a> and <a href="google-ad-grants.html">Google Ad Grants</a>.</p>
 
 </section>
 
 <section style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 40px">
 <div style="display: flex; flex-direction: column; gap: 12px">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #9AA3AF">How it works</div>
-<h2 style="margin: 0; font-family: 'Manrope', sans-serif; font-weight: 800; font-size: clamp(2rem, 3.4vw, 2.9rem); line-height: 1.08; letter-spacing: -0.03em">Four steps. No contracts.</h2>
+<h2 style="margin: 0; font-family: 'Manrope', sans-serif; font-weight: 800; font-size: clamp(2rem, 3.4vw, 2.9rem); line-height: 1.08; letter-spacing: -0.03em">Four steps.</h2>
 <p style="margin: 0; font-size: 18px; color: #C5CAD3; max-width: 620px">AI handles the routine work. I make the decisions. <a href="about.html">More about how I work</a>.</p>
 </div>
 <ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 28px">
-<li style="border-top: 2px solid #C8F03C; padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9AA3AF">Step 1</div><h3 style="margin: 0; font-family: 'Manrope', sans-serif; font-size: 22px; font-weight: 700">Audit</h3><p style="margin: 0; font-size: 16px; color: #C5CAD3">I review your accounts and tracking and show where budget is being wasted.</p></li>
-<li style="border-top: 2px solid #262B33; padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9AA3AF">Step 2</div><h3 style="margin: 0; font-family: 'Manrope', sans-serif; font-size: 22px; font-weight: 700">Plan</h3><p style="margin: 0; font-size: 16px; color: #C5CAD3">We agree targets, budgets and the tests to run in the first 90 days.</p></li>
-<li style="border-top: 2px solid #262B33; padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9AA3AF">Step 3</div><h3 style="margin: 0; font-family: 'Manrope', sans-serif; font-size: 22px; font-weight: 700">Launch</h3><p style="margin: 0; font-size: 16px; color: #C5CAD3">Campaigns are rebuilt or restructured, with measurement in place first.</p></li>
-<li style="border-top: 2px solid #262B33; padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9AA3AF">Step 4</div><h3 style="margin: 0; font-family: 'Manrope', sans-serif; font-size: 22px; font-weight: 700">Optimise and report</h3><p style="margin: 0; font-size: 16px; color: #C5CAD3">Continuous testing, with a plain-language report on a fixed schedule.</p></li>
+<li style="border-top: 2px solid #C8F03C; padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-family: 'Manrope', sans-serif; font-size: 22px; font-weight: 700">Audit</h3><p style="margin: 0; font-size: 16px; color: #C5CAD3">I review your accounts and tracking and show where budget is being wasted.</p></li>
+<li style="border-top: 2px solid #262B33; padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-family: 'Manrope', sans-serif; font-size: 22px; font-weight: 700">Plan</h3><p style="margin: 0; font-size: 16px; color: #C5CAD3">We agree targets, budgets and the tests to run in the first 90 days.</p></li>
+<li style="border-top: 2px solid #262B33; padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-family: 'Manrope', sans-serif; font-size: 22px; font-weight: 700">Launch</h3><p style="margin: 0; font-size: 16px; color: #C5CAD3">Campaigns are rebuilt or restructured, with measurement in place first.</p></li>
+<li style="border-top: 2px solid #262B33; padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-family: 'Manrope', sans-serif; font-size: 22px; font-weight: 700">Optimise and report</h3><p style="margin: 0; font-size: 16px; color: #C5CAD3">Continuous testing, with a plain-language report on a fixed schedule.</p></li>
 </ol>
 </section>
 
@@ -172,7 +165,6 @@ input:focus,select:focus,a:focus-visible,button:focus-visible{outline:2px solid 
 <section style="border-top: 1px solid #262B33">
 <div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 40px">
 <div style="display: flex; flex-direction: column; gap: 12px">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #9AA3AF">Results</div>
 <h2 style="margin: 0; font-family: 'Manrope', sans-serif; font-weight: 800; font-size: clamp(2rem, 3.4vw, 2.9rem); line-height: 1.08; letter-spacing: -0.03em">Numbers, not adjectives.</h2>
 <p style="margin: 0; color: #C5CAD3">Paid acquisition for a global ferry booking platform, November 2025 to October 2026, compared with the year before.</p>
 </div>
@@ -188,8 +180,7 @@ input:focus,select:focus,a:focus-visible,button:focus-visible{outline:2px solid 
 <section style="border-top: 1px solid #262B33">
 <div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 40px">
 <div style="display: flex; flex-direction: column; gap: 12px">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #9AA3AF">Questions</div>
-<h2 style="margin: 0; font-family: 'Manrope', sans-serif; font-weight: 800; font-size: clamp(2rem, 3.4vw, 2.9rem); line-height: 1.08; letter-spacing: -0.03em">No contracts. No minimum budget.</h2>
+<h2 style="margin: 0; font-family: 'Manrope', sans-serif; font-weight: 800; font-size: clamp(2rem, 3.4vw, 2.9rem); line-height: 1.08; letter-spacing: -0.03em">Questions.</h2>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 28px 40px">
 <div style="border-top: 1px solid #262B33; padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-family: 'Manrope', sans-serif; font-size: 20px; font-weight: 700">Is there a minimum ad budget?</h3><p style="margin: 0; font-size: 16px; color: #C5CAD3">No. There is no minimum budget. If paid ads do not make sense at your spend level, I will say so.</p></div>
@@ -207,13 +198,7 @@ input:focus,select:focus,a:focus-visible,button:focus-visible{outline:2px solid 
 <div style="flex: 1 1 460px; display: flex; flex-direction: column; gap: 22px">
 <h2 style="margin: 0; font-family: 'Manrope', sans-serif; font-weight: 800; font-size: clamp(2.2rem, 4vw, 3.4rem); line-height: 1.04; letter-spacing: -0.035em">Get in touch.</h2>
 <p style="margin: 0; font-size: 19px">Send a few details about your business and your ad accounts.</p>
-<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px">
-<li style="display: flex; gap: 12px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0E1116" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>Google Ads, Microsoft Ads, Apple Search Ads and Meta Ads</span></li>
-<li style="display: flex; gap: 12px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0E1116" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>Ongoing management or a one-off project</span></li>
-<li style="display: flex; gap: 12px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0E1116" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>Flat fees, agreed up front</span></li>
-<li style="display: flex; gap: 12px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0E1116" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>No contracts. No minimum budget.</span></li>
-</ul>
-<p style="margin: 0; font-size: 15px">Based in Greece, working with clients worldwide.</p>
+<p style="margin: 0; font-size: 15px">No contracts. No minimum budget. Based in Greece, working with clients worldwide.</p>
 <div><a href="mailto:info@futurebrainmarketing.com" style="font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #0E1116; padding: 12px 0; display: inline-block">info@futurebrainmarketing.com</a></div>
 </div>
 <form id="contact-form" data-subject="Website enquiry" style="flex: 1 1 380px; box-sizing: border-box; background: #0E1116; color: #F6F4EF; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 16px">
@@ -302,6 +287,13 @@ input:focus,select:focus,a:focus-visible,button:focus-visible{outline:2px solid 
     bar.querySelector('.fb-no').addEventListener('click', function(){ close('declined'); });
   }
 })();
+</script>
+<script>
+(function(){var h=document.querySelector('header'),b=document.querySelector('.fb-menubtn');if(!h||!b)return;
+function set(o){h.classList.toggle('fb-open',o);b.setAttribute('aria-expanded',o?'true':'false');}
+b.addEventListener('click',function(){set(!h.classList.contains('fb-open'));});
+h.querySelectorAll('nav a').forEach(function(a){a.addEventListener('click',function(){set(false);});});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false);});})();
 </script>
 </body>
 </html>

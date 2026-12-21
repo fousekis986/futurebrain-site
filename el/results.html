@@ -63,6 +63,14 @@ input:focus,select:focus,a:focus-visible,button:focus-visible{outline:2px solid 
 .fb-cookie .fb-no{background:transparent;color:#F6F4EF;border:1px solid #6B7280}
 @media (max-width:1235px){header nav{gap:8px 16px !important;font-size:14px !important}}
 @media (max-width:820px){header nav{gap:8px 12px !important}.fb-navcta{padding:12px 14px !important}}
+.fb-menubtn{display:none;background:none;border:1px solid #262B33;border-radius:10px;width:44px;height:44px;align-items:center;justify-content:center;color:#F6F4EF;cursor:pointer;padding:0}
+@media (max-width:760px){
+ .fb-menubtn{display:inline-flex}
+ header nav{display:none !important}
+ header.fb-open nav{display:flex !important;flex-direction:column;align-items:stretch !important;gap:0 !important;position:absolute;top:100%;left:0;right:0;background:#0E1116;border-bottom:1px solid #262B33;padding:4px 20px 20px;font-size:17px !important}
+ header.fb-open .fb-navlink{display:block;padding:14px 0 !important;border-bottom:1px solid #262B33}
+ header.fb-open .fb-navcta{display:block;text-align:center;margin-top:16px}
+}
 @media (max-width:760px){
  .fb-navlink,.fb-navcta{display:none}
  .fb-wm{font-size:20px !important}
@@ -93,7 +101,8 @@ input:focus,select:focus,a:focus-visible,button:focus-visible{outline:2px solid 
 </svg>
 <span class="fb-wm" style="font-family: 'Manrope', sans-serif; font-size: 24px; font-weight: 800; letter-spacing: -0.03em; white-space: nowrap">future brain <span style="font-weight: 500; color: #C8F03C">marketing</span></span>
 </a>
-<nav aria-label="Main" style="display: flex; align-items: center; flex-wrap: wrap; gap: 8px 28px; font-size: 15px">
+<button class="fb-menubtn" type="button" aria-label="Μενού" aria-expanded="false" aria-controls="fb-nav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
+<nav id="fb-nav" aria-label="Main" style="display: flex; align-items: center; flex-wrap: wrap; gap: 8px 28px; font-size: 15px">
 <a class="fb-navlink" href="/el/#services" style="text-decoration: none; padding: 12px 0">Υπηρεσίες</a>
 <a class="fb-navlink" href="travel.html" style="text-decoration: none; padding: 12px 0">Τουρισμός</a>
 <a class="fb-navlink" href="about.html" style="text-decoration: none; padding: 12px 0">Σχετικά</a>
@@ -165,13 +174,7 @@ input:focus,select:focus,a:focus-visible,button:focus-visible{outline:2px solid 
 <div style="flex: 1 1 460px; display: flex; flex-direction: column; gap: 22px">
 <h2 style="margin: 0; font-family: 'Manrope', sans-serif; font-weight: 800; font-size: clamp(2.2rem, 4vw, 3.4rem); line-height: 1.04; letter-spacing: -0.035em">Επικοινωνία.</h2>
 <p style="margin: 0; font-size: 19px">Στείλτε μερικά στοιχεία για την επιχείρησή σας και τους διαφημιστικούς σας λογαριασμούς.</p>
-<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px">
-<li style="display: flex; gap: 12px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0E1116" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>Google Ads, Microsoft Ads, Apple Search Ads και Meta Ads</span></li>
-<li style="display: flex; gap: 12px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0E1116" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>Συνεχής διαχείριση ή μεμονωμένο project</span></li>
-<li style="display: flex; gap: 12px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0E1116" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>Σταθερή αμοιβή, συμφωνημένη εκ των προτέρων</span></li>
-<li style="display: flex; gap: 12px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0E1116" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>Χωρίς συμβόλαια. Χωρίς ελάχιστο budget.</span></li>
-</ul>
-<p style="margin: 0; font-size: 15px">Με έδρα την Ελλάδα, για πελάτες σε όλο τον κόσμο.</p>
+<p style="margin: 0; font-size: 15px">Χωρίς συμβόλαια. Χωρίς ελάχιστο budget. Με έδρα την Ελλάδα, για πελάτες σε όλο τον κόσμο.</p>
 <div><a href="mailto:info@futurebrainmarketing.com" style="font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #0E1116; padding: 12px 0; display: inline-block">info@futurebrainmarketing.com</a></div>
 </div>
 <form id="contact-form" data-subject="Website enquiry" style="flex: 1 1 380px; box-sizing: border-box; background: #0E1116; color: #F6F4EF; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 16px">
@@ -260,6 +263,13 @@ input:focus,select:focus,a:focus-visible,button:focus-visible{outline:2px solid 
     bar.querySelector('.fb-no').addEventListener('click', function(){ close('declined'); });
   }
 })();
+</script>
+<script>
+(function(){var h=document.querySelector('header'),b=document.querySelector('.fb-menubtn');if(!h||!b)return;
+function set(o){h.classList.toggle('fb-open',o);b.setAttribute('aria-expanded',o?'true':'false');}
+b.addEventListener('click',function(){set(!h.classList.contains('fb-open'));});
+h.querySelectorAll('nav a').forEach(function(a){a.addEventListener('click',function(){set(false);});});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false);});})();
 </script>
 </body>
 </html>

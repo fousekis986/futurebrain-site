@@ -52,6 +52,14 @@ input:focus,select:focus,a:focus-visible,button:focus-visible{outline:2px solid 
 .fb-cookie .fb-no{background:transparent;color:#F6F4EF;border:1px solid #6B7280}
 @media (max-width:1235px){header nav{gap:8px 16px !important;font-size:14px !important}}
 @media (max-width:820px){header nav{gap:8px 12px !important}.fb-navcta{padding:12px 14px !important}}
+.fb-menubtn{display:none;background:none;border:1px solid #262B33;border-radius:10px;width:44px;height:44px;align-items:center;justify-content:center;color:#F6F4EF;cursor:pointer;padding:0}
+@media (max-width:760px){
+ .fb-menubtn{display:inline-flex}
+ header nav{display:none !important}
+ header.fb-open nav{display:flex !important;flex-direction:column;align-items:stretch !important;gap:0 !important;position:absolute;top:100%;left:0;right:0;background:#0E1116;border-bottom:1px solid #262B33;padding:4px 20px 20px;font-size:17px !important}
+ header.fb-open .fb-navlink{display:block;padding:14px 0 !important;border-bottom:1px solid #262B33}
+ header.fb-open .fb-navcta{display:block;text-align:center;margin-top:16px}
+}
 @media (max-width:760px){
  .fb-navlink,.fb-navcta{display:none}
  .fb-wm{font-size:20px !important}
@@ -82,7 +90,8 @@ input:focus,select:focus,a:focus-visible,button:focus-visible{outline:2px solid 
 </svg>
 <span class="fb-wm" style="font-family: 'Manrope', sans-serif; font-size: 24px; font-weight: 800; letter-spacing: -0.03em; white-space: nowrap">future brain <span style="font-weight: 500; color: #C8F03C">marketing</span></span>
 </a>
-<nav aria-label="Main" style="display: flex; align-items: center; flex-wrap: wrap; gap: 8px 28px; font-size: 15px">
+<button class="fb-menubtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="fb-nav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
+<nav id="fb-nav" aria-label="Main" style="display: flex; align-items: center; flex-wrap: wrap; gap: 8px 28px; font-size: 15px">
 <a class="fb-navlink" href="/#services" style="text-decoration: none; padding: 12px 0">Services</a>
 <a class="fb-navlink" href="travel.html" style="text-decoration: none; padding: 12px 0">Travel and hospitality</a>
 <a class="fb-navlink" href="about.html" style="text-decoration: none; padding: 12px 0">About</a>
@@ -108,21 +117,21 @@ input:focus,select:focus,a:focus-visible,button:focus-visible{outline:2px solid 
 
 <section>
 <div style="max-width: 1200px; margin: 0 auto; padding: 88px 32px; display: flex; flex-direction: column; gap: 32px">
-<div style="display: flex; flex-direction: column; gap: 12px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #9AA3AF">The situation</div><h2 style="margin: 0; font-family: 'Manrope', sans-serif; font-weight: 800; font-size: clamp(2rem, 3.4vw, 2.9rem); line-height: 1.08; letter-spacing: -0.03em; max-width: 760px">Where the account started.</h2></div>
+<div style="display: flex; flex-direction: column; gap: 12px"><h2 style="margin: 0; font-family: 'Manrope', sans-serif; font-weight: 800; font-size: clamp(2rem, 3.4vw, 2.9rem); line-height: 1.08; letter-spacing: -0.03em; max-width: 760px">Where the account started.</h2></div>
 <p style="margin: 0; max-width: 760px; font-size: 18px; color: #C5CAD3">A manufacturer of industrial kilns. Few people search for a product like this, so the account had to find the right searches and pay for as few of the wrong ones as possible.</p>
 </div>
 </section>
 
 <section style="border-top: 1px solid #262B33">
 <div style="max-width: 1200px; margin: 0 auto; padding: 88px 32px; display: flex; flex-direction: column; gap: 32px">
-<div style="display: flex; flex-direction: column; gap: 12px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #9AA3AF">The work</div><h2 style="margin: 0; font-family: 'Manrope', sans-serif; font-weight: 800; font-size: clamp(2rem, 3.4vw, 2.9rem); line-height: 1.08; letter-spacing: -0.03em; max-width: 760px">What was done.</h2></div>
+<div style="display: flex; flex-direction: column; gap: 12px"><h2 style="margin: 0; font-family: 'Manrope', sans-serif; font-weight: 800; font-size: clamp(2rem, 3.4vw, 2.9rem); line-height: 1.08; letter-spacing: -0.03em; max-width: 760px">What was done.</h2></div>
 <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 14px; max-width: 760px; font-size: 18px; color: #C5CAD3"><li style="display: flex; gap: 14px"><span aria-hidden="true" style="color: #C8F03C">+</span><span>Researched niche keywords, with cost-per-click benchmarks for each.</span></li><li style="display: flex; gap: 14px"><span aria-hidden="true" style="color: #C8F03C">+</span><span>Built tightly themed ad groups on exact and phrase match with manual bids.</span></li><li style="display: flex; gap: 14px"><span aria-hidden="true" style="color: #C8F03C">+</span><span>Moved to automated bidding as conversion data built up.</span></li><li style="display: flex; gap: 14px"><span aria-hidden="true" style="color: #C8F03C">+</span><span>Updated negative keywords after every optimisation.</span></li><li style="display: flex; gap: 14px"><span aria-hidden="true" style="color: #C8F03C">+</span><span>Added sitelink, callout, snippet and call extensions.</span></li></ul>
 </div>
 </section>
 
 <section style="border-top: 1px solid #262B33">
 <div style="max-width: 1200px; margin: 0 auto; padding: 88px 32px; display: flex; flex-direction: column; gap: 32px">
-<div style="display: flex; flex-direction: column; gap: 12px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #9AA3AF">The results</div><h2 style="margin: 0; font-family: 'Manrope', sans-serif; font-weight: 800; font-size: clamp(2rem, 3.4vw, 2.9rem); line-height: 1.08; letter-spacing: -0.03em; max-width: 760px">The numbers.</h2></div>
+<div style="display: flex; flex-direction: column; gap: 12px"><h2 style="margin: 0; font-family: 'Manrope', sans-serif; font-weight: 800; font-size: clamp(2rem, 3.4vw, 2.9rem); line-height: 1.08; letter-spacing: -0.03em; max-width: 760px">The numbers.</h2></div>
 <div style="overflow-x: auto"><table style="width: 100%; min-width: 0; border-collapse: collapse; font-size: 16px"><thead><tr><th style="text-align: left; padding: 0 16px 12px 0; border-bottom: 1px solid #4A515D; font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 400; letter-spacing: 0.14em; text-transform: uppercase; color: #9AA3AF">Metric</th><th style="text-align: left; padding: 0 16px 12px 0; border-bottom: 1px solid #4A515D; font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 400; letter-spacing: 0.14em; text-transform: uppercase; color: #9AA3AF">Result</th></tr></thead><tbody><tr><td style="padding: 14px 16px 14px 0; border-bottom: 1px solid #262B33; vertical-align: top">Conversions</td><td style="padding: 14px 16px 14px 0; border-bottom: 1px solid #262B33; vertical-align: top">1.92K</td></tr><tr><td style="padding: 14px 16px 14px 0; border-bottom: 1px solid #262B33; vertical-align: top">Cost per conversion</td><td style="padding: 14px 16px 14px 0; border-bottom: 1px solid #262B33; vertical-align: top">$35.16</td></tr><tr><td style="padding: 14px 16px 14px 0; border-bottom: 1px solid #262B33; vertical-align: top">Clicks</td><td style="padding: 14px 16px 14px 0; border-bottom: 1px solid #262B33; vertical-align: top">230K</td></tr><tr><td style="padding: 14px 16px 14px 0; border-bottom: 1px solid #262B33; vertical-align: top">Ad spend</td><td style="padding: 14px 16px 14px 0; border-bottom: 1px solid #262B33; vertical-align: top">$67.4K</td></tr><tr><td style="padding: 14px 16px 14px 0; border-bottom: 1px solid #262B33; vertical-align: top">Cost per click, approximately</td><td style="padding: 14px 16px 14px 0; border-bottom: 1px solid #262B33; vertical-align: top">$0.29</td></tr><tr><td style="padding: 14px 16px 14px 0; border-bottom: 1px solid #262B33; vertical-align: top">Conversion rate, approximately</td><td style="padding: 14px 16px 14px 0; border-bottom: 1px solid #262B33; vertical-align: top">0.8%</td></tr></tbody></table></div>
 <p style="margin: 0; max-width: 760px; font-size: 15px; color: #9AA3AF">Cost per click and conversion rate are calculated from the totals above.</p>
 </div>
@@ -140,13 +149,7 @@ input:focus,select:focus,a:focus-visible,button:focus-visible{outline:2px solid 
 <div style="flex: 1 1 460px; display: flex; flex-direction: column; gap: 22px">
 <h2 style="margin: 0; font-family: 'Manrope', sans-serif; font-weight: 800; font-size: clamp(2.2rem, 4vw, 3.4rem); line-height: 1.04; letter-spacing: -0.035em">Get in touch.</h2>
 <p style="margin: 0; font-size: 19px">Send a few details about your business and your ad accounts.</p>
-<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px">
-<li style="display: flex; gap: 12px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0E1116" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>Google Ads, Microsoft Ads, Apple Search Ads and Meta Ads</span></li>
-<li style="display: flex; gap: 12px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0E1116" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>Ongoing management or a one-off project</span></li>
-<li style="display: flex; gap: 12px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0E1116" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>Flat fees, agreed up front</span></li>
-<li style="display: flex; gap: 12px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0E1116" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M4 12.5l5 5L20 6.5"></path></svg><span>No contracts. No minimum budget.</span></li>
-</ul>
-<p style="margin: 0; font-size: 15px">Based in Greece, working with clients worldwide.</p>
+<p style="margin: 0; font-size: 15px">No contracts. No minimum budget. Based in Greece, working with clients worldwide.</p>
 <div><a href="mailto:info@futurebrainmarketing.com" style="font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #0E1116; padding: 12px 0; display: inline-block">info@futurebrainmarketing.com</a></div>
 </div>
 <form id="contact-form" data-subject="Website enquiry" style="flex: 1 1 380px; box-sizing: border-box; background: #0E1116; color: #F6F4EF; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 16px">
@@ -235,6 +238,13 @@ input:focus,select:focus,a:focus-visible,button:focus-visible{outline:2px solid 
     bar.querySelector('.fb-no').addEventListener('click', function(){ close('declined'); });
   }
 })();
+</script>
+<script>
+(function(){var h=document.querySelector('header'),b=document.querySelector('.fb-menubtn');if(!h||!b)return;
+function set(o){h.classList.toggle('fb-open',o);b.setAttribute('aria-expanded',o?'true':'false');}
+b.addEventListener('click',function(){set(!h.classList.contains('fb-open'));});
+h.querySelectorAll('nav a').forEach(function(a){a.addEventListener('click',function(){set(false);});});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false);});})();
 </script>
 </body>
 </html>
